@@ -313,7 +313,12 @@
       "midia": [
         "ig/semana-02/2026-12-02-qua-19h-reels-estetica.mp4"
       ],
-      "capa": "ig/semana-02/2026-12-02-qua-19h-reels-estetica-capa.jpg"
+      "capa": "ig/semana-02/2026-12-02-qua-19h-reels-estetica-capa.jpg",
+      "publicado": {
+        "em": "2026-12-02T22:04:00.388Z",
+        "media_id": "18235201957331440",
+        "permalink": "https://www.instagram.com/reel/DgdlTHrNahA/"
+      }
     },
     {
       "id": "s02-0312-carrossel-imersao",
